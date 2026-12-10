@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Irfanul017/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Irfanul017/LeetCode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/Irfanul017/LeetCode/tree/master/1539-kth-missing-positive-number) |
+| [2295-replace-elements-in-an-array](https://github.com/Irfanul017/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Irfanul017/LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Bit Manipulation
 |  |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Irfanul017/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Irfanul017/LeetCode/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Irfanul017/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [2295-replace-elements-in-an-array](https://github.com/Irfanul017/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Irfanul017/LeetCode/tree/master/0054-spiral-matrix) |
+| [2295-replace-elements-in-an-array](https://github.com/Irfanul017/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## Prefix Sum
 |  |
 | ------- |
